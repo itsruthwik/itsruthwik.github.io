@@ -18,7 +18,7 @@ const portfolioSectionData = {
       name: 'Hardblocks Without the Hard Work: A Retargetable Compilation Framework for DL-Optimized FPGAs',
       dates: [null, null],
       details: [
-        { label: 'Venue', value: 'ACM ISFPGA, 2027' },
+        { label: 'Venue', value: 'ISFPGA, 2027' },
         { label: 'Type', value: 'Conference' },
         {
           label: 'Authors',
@@ -122,7 +122,7 @@ const portfolioSectionData = {
       name: 'Closing the Loop on FPGA Verification: An Iterative Framework for Maximizing Routing Resource Coverage',
       dates: [null, null],
       details: [
-        { label: 'Venue', value: 'ACM ISFPGA, 2026' },
+        { label: 'Venue', value: 'ISFPGA, 2026' },
         { label: 'Type', value: 'Poster' },
         { label: 'Authors', value: '**Ruthwik Reddy Sunketa** and Aman Arora' },
       ],
