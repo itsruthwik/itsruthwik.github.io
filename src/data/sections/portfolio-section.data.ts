@@ -15,6 +15,33 @@ const portfolioSectionData = {
   },
   projects: [
     {
+      name: 'Hardblocks Without the Hard Work: A Retargetable Compilation Framework for DL-Optimized FPGAs',
+      dates: [null, null],
+      details: [
+        { label: 'Venue', value: 'ACM ISFPGA, 2027' },
+        { label: 'Type', value: 'Conference' },
+        {
+          label: 'Authors',
+          value: '**Ruthwik Reddy Sunketa**, Abhishek Kumar Jain, and Aman Arora',
+        },
+      ],
+      pdfDetails: [
+        {
+          label: 'PDF',
+          value: 'Atlas_FPGA2027.pdf',
+          url: 'https://labs.engineering.asu.edu/advent/sites/g/files/litvpz6151/files/2026-12/Atlas_FPGA2027.pdf',
+        },
+      ],
+      description:
+        'Presented ATLAS, an automated compilation framework that converts high-level DL model descriptions into FPGA implementations using custom DL-optimized hardblocks, with no manual RTL design or explicit hardblock instantiation. Evaluated on hardblocks at three granularities (DSP dot-product, Matrix-Vector Engine, and Tensor Slice) across full MLP, CNN, and Transformer models, achieving **2.1× to 7.8× higher efficiency** than hls4ml and reaching **90% of handwritten RTL efficiency** from the same input. Case studies show rapid architecture exploration of new hardblocks and seamless programming of AMD DSP58 sum-of-products mode.',
+      tagsList: {
+        tags: [],
+      },
+      links: [
+        pdf({ url: 'https://labs.engineering.asu.edu/advent/sites/g/files/litvpz6151/files/2026-12/Atlas_FPGA2027.pdf' }),
+      ],
+    },
+    {
       name: 'ATLAS: Automated HLS for DL-Optimized FPGAs',
       dates: [null, null],
       details: [
